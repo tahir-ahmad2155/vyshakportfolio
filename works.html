@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Design Archive | Creative Developer">
+  <title>Archive | Creative Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
+  <style>
+     .works-archive {
+        padding: 20vh 10vw 10vh;
+        min-height: 100vh;
+     }
+     .archive-title {
+        font-family: var(--font-secondary);
+        font-size: clamp(3rem, 7vw, 7rem);
+        font-weight: 800;
+        line-height: 1;
+        letter-spacing: -3px;
+        margin-bottom: 8rem;
+     }
+     .grid-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+        gap: 3rem;
+     }
+     .grid-item {
+        position: relative;
+        text-decoration: none;
+        color: inherit;
+        display: block;
+        opacity: 0;
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        padding: 1.5rem;
+        border-radius: 24px;
+        backdrop-filter: blur(10px);
+        transition: transform 0.4s, border-color 0.4s;
+     }
+     .grid-item:hover {
+        transform: translateY(-10px);
+        border-color: var(--accent-color);
+     }
+     .item-img-wrapper {
+        width: 100%;
+        aspect-ratio: 16/10;
+        overflow: hidden;
+        border-radius: 16px;
+        background-color: #111;
+     }
+     .item-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+     }
+     .grid-item:hover .item-img {
+        transform: scale(1.08);
+     }
+     .item-info {
+        margin-top: 1.5rem;
+        padding: 0 0.5rem;
+     }
+     .item-title {
+        font-family: var(--font-secondary);
+        font-size: 1.8rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+     }
+     .item-cat {
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: var(--text-secondary);
+        font-weight: 600;
+     }
+     
+     @media (max-width: 768px) {
+        .grid-container { grid-template-columns: 1fr; gap: 2rem; }
+        .archive-title { margin-bottom: 4rem; }
+        .works-archive { padding: 15vh 1.5rem 5vh; }
+     }
+  </style>
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Noise effect -->
+  <div class="noise"></div>
+
+  <!-- Background Blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+     <a href="index.html" class="logo" style="text-decoration:none; color:inherit;">VYSH<span>.</span></a>
+     <div class="menu-links" style="display:flex; gap:2.5rem;">
+        <a href="works.html" style="color:var(--text-secondary); text-decoration:none; text-transform:uppercase; font-size:0.8rem; font-weight:700; letter-spacing:2px; opacity:0.5;">Archive</a>
+        <a href="about.html" style="color:var(--text-secondary); text-decoration:none; text-transform:uppercase; font-size:0.8rem; font-weight:700; letter-spacing:2px;">Story</a>
+        <a href="contact.html" style="color:var(--text-secondary); text-decoration:none; text-transform:uppercase; font-size:0.8rem; font-weight:700; letter-spacing:2px;">Connect</a>
+     </div>
+  </nav>
+
+  <main id="smooth-wrapper">
+    <div id="smooth-content">
+       
+       <section class="works-archive">
+          <h1 class="archive-title"><span class="reveal-text">Project</span> <br> <span class="reveal-text italic-text">Repository.</span></h1>
+          
+          <div class="grid-container">
+             <!-- Item 1 -->
+             <a href="#" class="grid-item">
+                <div class="item-img-wrapper">
+                   <img src="assets/aesthetic_haven_1775238097808.png" class="item-img" alt="Editorial layout">
+                </div>
+                <div class="item-info">
+                   <h2 class="item-title">Aesthetic Haven</h2>
+                   <p class="item-cat">Editorial Design</p>
+                </div>
+             </a>
+
+             <!-- Item 2 -->
+             <a href="#" class="grid-item">
+                <div class="item-img-wrapper">
+                   <img src="assets/lumina_1775238121035.png" class="item-img" alt="Brand Identity">
+                </div>
+                <div class="item-info">
+                   <h2 class="item-title">Lumina</h2>
+                   <p class="item-cat">Brand Identity</p>
+                </div>
+             </a>
+
+             <!-- Item 3 -->
+             <a href="#" class="grid-item">
+                <div class="item-img-wrapper">
+                   <img src="assets/forma_1775238200752.png" class="item-img" alt="Typography Layout">
+                </div>
+                <div class="item-info">
+                   <h2 class="item-title">Forma</h2>
+                   <p class="item-cat">Typography</p>
+                </div>
+             </a>
+
+             <!-- Item 4 -->
+             <a href="#" class="grid-item">
+                <div class="item-img-wrapper">
+                   <img src="assets/aesthetic_haven_1775238097808.png" style="transform: scaleX(-1)" class="item-img" alt="Packaging">
+                </div>
+                <div class="item-info">
+                   <h2 class="item-title">Aura Cache</h2>
+                   <p class="item-cat">Packaging Design</p>
+                </div>
+             </a>
+
+             <!-- Item 5 -->
+             <a href="#" class="grid-item">
+                <div class="item-img-wrapper">
+                   <img src="assets/lumina_1775238121035.png" style="transform: scaleY(-1)" class="item-img" alt="Poster Design">
+                </div>
+                <div class="item-info">
+                   <h2 class="item-title">Nexus Core</h2>
+                   <p class="item-cat">Poster Series</p>
+                </div>
+             </a>
+
+             <!-- Item 6 -->
+             <a href="#" class="grid-item">
+                <div class="item-img-wrapper">
+                   <img src="assets/forma_1775238200752.png" style="transform: scaleX(-1) rotate(180deg)" class="item-img" alt="Concept">
+                </div>
+                <div class="item-info">
+                   <h2 class="item-title">System Brutal</h2>
+                   <p class="item-cat">Concept Art</p>
+                </div>
+             </a>
+          </div>
+       </section>
+
+
+       <!-- Contact section included at bottom -->
+       <section class="contact" style="padding: 10vh 10vw 20vh;">
+          <div class="contact-content">
+             <a href="mailto:vyshakh@example.com" class="contact-btn">vyshakh@example.com</a>
+          </div>
+       </section>
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="main.js"></script>
+  <script>
+      // specific staggered fade up for the grid items
+      window.addEventListener("load", () => {
+          gsap.utils.toArray('.grid-item').forEach((item, i) => {
+              gsap.fromTo(item, 
+                  { y: 80, opacity: 0 }, 
+                  { 
+                      y: 0, opacity: 1, 
+                      duration: 1.2, 
+                      ease: "power3.out", 
+                      scrollTrigger: {
+                          trigger: item,
+                          start: "top 85%"
+                      }
+                  }
+              );
+          });
+      });
+  </script>
+</body>
+</html>

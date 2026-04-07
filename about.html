@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About | Creative Developer">
+  <title>Story | Creative Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
+  <style>
+     .about-page-hero {
+        padding: 25vh 10vw 10vh;
+     }
+     .about-title {
+        font-family: var(--font-secondary);
+        font-size: clamp(3rem, 8vw, 8rem);
+        font-weight: 800;
+        line-height: 1;
+        letter-spacing: -3px;
+        margin-bottom: 8rem;
+     }
+     .about-grid {
+        display: flex;
+        gap: 8vw;
+        flex-wrap: wrap;
+     }
+     .about-col-main {
+        flex: 1.5;
+        min-width: 300px;
+     }
+     .about-col-side {
+        flex: 1;
+        min-width: 300px;
+     }
+     .about-paragraph {
+        font-size: 1.3rem;
+        font-weight: 400;
+        line-height: 1.7;
+        color: var(--text-secondary);
+        margin-bottom: 2.5rem;
+     }
+     .about-h3 {
+        font-family: var(--font-secondary);
+        font-size: 2rem;
+        margin-bottom: 2.5rem;
+        font-weight: 700;
+        color: var(--accent-color);
+     }
+     .about-list {
+        list-style: none;
+        margin-bottom: 4rem;
+     }
+     .about-list li {
+        font-size: 1rem;
+        font-weight: 600;
+        border-bottom: 1px solid var(--border-color);
+        padding: 1.2rem 0;
+        display: flex;
+        justify-content: space-between;
+     }
+     .about-list li span {
+        color: var(--text-secondary);
+        font-weight: 400;
+     }
+  </style>
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Noise effect -->
+  <div class="noise"></div>
+
+  <!-- Background Blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+     <a href="index.html" class="logo" style="text-decoration:none; color:inherit;">VYSH<span>.</span></a>
+     <div class="menu-links" style="display:flex; gap:2.5rem;">
+        <a href="works.html" style="color:var(--text-secondary); text-decoration:none; text-transform:uppercase; font-size:0.8rem; font-weight:700; letter-spacing:2px;">Archive</a>
+        <a href="about.html" style="color:var(--text-secondary); text-decoration:none; text-transform:uppercase; font-size:0.8rem; font-weight:700; letter-spacing:2px; opacity:0.5;">Story</a>
+        <a href="contact.html" style="color:var(--text-secondary); text-decoration:none; text-transform:uppercase; font-size:0.8rem; font-weight:700; letter-spacing:2px;">Connect</a>
+     </div>
+  </nav>
+
+  <main id="smooth-wrapper">
+    <div id="smooth-content">
+       
+       <!-- About Page Hero -->
+       <section class="about-page-hero">
+          <h1 class="about-title"><span class="reveal-text">Building</span> <br> <span class="reveal-text italic-text">the Future</span> <br> <span class="reveal-text">of Experience.</span></h1>
+          
+          <div class="about-grid">
+             <div class="about-col-main" style="opacity: 0" id="fade-col-1">
+                <p class="about-paragraph">
+                   Design is more than aesthetic; it's a strategic language. My journey started with a fascination for the visual world — from street-level advertising to the high-end digital interfaces that define our modern era. I realized early on that a message only connects when the design speaks first.
+                </p>
+                <p class="about-paragraph">
+                  Merging precision typography with bold minimalism, I've spent years refining a craft that values impact and clarity. Every project is an opportunity to push the boundaries of visual communication and brand narrative.
+                </p>
+                <p class="about-paragraph">
+                   Today, I partner with forward-thinking entities to translate complex ideas into intuitive, bold, and high-performance digital identities.
+                </p>
+             </div>
+             
+             <div class="about-col-side" style="opacity: 0" id="fade-col-2">
+                 <h3 class="about-h3">Selected Roles</h3>
+                 <ul class="about-list">
+                    <li>Creative Strategy <span>2023 - Present</span></li>
+                    <li>Senior Visual Designer <span>2021 - 2023</span></li>
+                    <li>Product Design <span>2019 - 2021</span></li>
+                 </ul>
+
+                 <h3 class="about-h3">Specialization</h3>
+                 <ul class="about-list">
+                    <li>Brand Systems <span>Identity</span></li>
+                    <li>Visual Narratives <span>Motion</span></li>
+                    <li>Digital Experience <span>Interactive</span></li>
+                 </ul>
+             </div>
+          </div>
+       </section>
+
+       <!-- Contact -->
+       <section class="contact" id="contact" style="padding: 10vh 10vw;">
+          <div class="contact-content">
+             <h2 class="contact-heading" style="margin-bottom: 3rem;">Initiate.</h2>
+             <a href="mailto:vyshakh@example.com" class="btn-primary">Connect via Email</a>
+             <div class="socials" style="margin-top: 5rem;">
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+             </div>
+          </div>
+       </section>
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="main.js"></script>
+  <script>
+      // Add a simple fade up to the about text when loaded
+      window.addEventListener("load", () => {
+          gsap.fromTo("#fade-col-1", 
+              { y: 50, opacity: 0 }, 
+              { y: 0, opacity: 1, duration: 1.5, ease: "power3.out", delay: 0.8 }
+          );
+          gsap.fromTo("#fade-col-2", 
+              { y: 50, opacity: 0 }, 
+              { y: 0, opacity: 1, duration: 1.5, ease: "power3.out", delay: 1 }
+          );
+      });
+  </script>
+</body>
+</html>

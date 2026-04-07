@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Modern Personal Portfolio">
+  <title>Portfolio | Creative Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Noise effect -->
+  <div class="noise"></div>
+
+  <!-- Background Blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <nav class="navbar">
+     <a href="index.html" class="logo" style="text-decoration:none; color:inherit;">VYSH<span>.</span></a>
+     <div class="menu-links" style="display:flex; gap:2.5rem;">
+        <a href="works.html" style="color:var(--text-secondary); text-decoration:none; text-transform:uppercase; font-size:0.8rem; font-weight:700; letter-spacing:2px;">Archive</a>
+        <a href="about.html" style="color:var(--text-secondary); text-decoration:none; text-transform:uppercase; font-size:0.8rem; font-weight:700; letter-spacing:2px;">Story</a>
+        <a href="contact.html" style="color:var(--text-secondary); text-decoration:none; text-transform:uppercase; font-size:0.8rem; font-weight:700; letter-spacing:2px;">Connect</a>
+     </div>
+  </nav>
+
+  <main id="smooth-wrapper">
+    <div id="smooth-content">
+       
+       <!-- Hero -->
+       <section class="hero" id="hero">
+          <div class="hero-content">
+             <h1 class="hero-title"><span class="reveal-text">Designing</span> <br> <span class="reveal-text italic-text">Impactful</span> <br> <span class="reveal-text">Experiences.</span></h1>
+             <p class="hero-tagline">A graphic designer and visual strategist crafting bold identities, editorial layouts, and high-performance digital narratives.</p>
+             <div style="margin-top: 3rem;">
+                <a href="#work" class="btn-primary">View Projects</a>
+             </div>
+          </div>
+       </section>
+
+       <!-- About (Story style) -->
+       <section class="about" id="about">
+          <div class="about-container">
+             <h2 class="section-heading">The Journey</h2>
+             <div class="story-items">
+                <div class="story-item">
+                   <span class="year">Evolution</span>
+                   <div class="story-text">Crafting powerful visual identities and comprehensive branding systems for forward-thinking clients.</div>
+                </div>
+                <div class="story-item">
+                   <span class="year">Foundation</span>
+                   <div class="story-text">Dedicated to mastering typography, print layout, and the subtle art of color theory.</div>
+                </div>
+                <div class="story-item">
+                   <span class="year">Origins</span>
+                   <div class="story-text">Began exploring the profound relationship between stark minimalism and editorial composition.</div>
+                </div>
+             </div>
+          </div>
+       </section>
+
+       <!-- Work (Horizontal) -->
+       <section class="work" id="work">
+          <div class="work-header">
+             <h2 class="section-heading">Selected Projects</h2>
+          </div>
+          <div class="work-gallery-wrapper">
+             <div class="work-gallery">
+                <div class="project">
+                   <div class="project-image-container">
+                      <div class="project-image" style="background-image: url('assets/aesthetic_haven_1775238097808.png');"></div>
+                   </div>
+                   <h3 class="project-title">Aesthetic Haven</h3>
+                   <span class="project-category">Editorial Design</span>
+                </div>
+                <div class="project">
+                   <div class="project-image-container">
+                      <div class="project-image" style="background-image: url('assets/lumina_1775238121035.png');"></div>
+                   </div>
+                   <h3 class="project-title">Lumina</h3>
+                   <span class="project-category">Creative Direction</span>
+                </div>
+                <div class="project">
+                   <div class="project-image-container">
+                      <div class="project-image" style="background-image: url('assets/forma_1775238200752.png');"></div>
+                   </div>
+                   <h3 class="project-title">Forma</h3>
+                   <span class="project-category">Visual Identity</span>
+                </div>
+             </div>
+          </div>
+          <div style="text-align: center; margin-top: 15vh;">
+              <a href="works.html" class="socials a" style="font-size: 1rem; color:var(--accent-color);">Discover Archive →</a>
+          </div>
+       </section>
+
+
+       <!-- Skills / Marquee -->
+       <section class="skills" id="skills">
+          <div class="marquee">
+             <div class="marquee-content">
+                 <span>Typography •</span>
+                 <span>Brand Identity •</span>
+                 <span>Editorial Design •</span>
+                 <span>Print Layout •</span>
+                 <span>Packaging •</span>
+             </div>
+             <div class="marquee-content" aria-hidden="true">
+                 <span>Typography •</span>
+                 <span>Brand Identity •</span>
+                 <span>Editorial Design •</span>
+                 <span>Print Layout •</span>
+                 <span>Packaging •</span>
+             </div>
+          </div>
+       </section>
+
+       <!-- Contact -->
+       <section class="contact" id="contact">
+          <div class="contact-content">
+             <h2 class="contact-heading">Let's create something<br>beautiful together.</h2>
+             <a href="mailto:hello@example.com" class="contact-btn">hello@example.com</a>
+             <div class="socials">
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+             </div>
+          </div>
+       </section>
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
